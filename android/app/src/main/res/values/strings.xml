@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CifraLink</string>
+    <string name="app_base_url" translatable="false">https://ais-pre-r7cmrxuefzsjrsiurr5eeu-17278758699.europe-west2.run.app</string>
+    <string name="offline_title">Sin conexión a internet</string>
+    <string name="offline_message">Comprueba tu Wi-Fi o datos móviles e inténtalo de nuevo para usar CifraLink.</string>
+    <string name="retry_label">Reintentar</string>
+</resources>

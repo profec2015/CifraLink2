@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cifralink_emerald">#0D7A5F</color>
+    <color name="cifralink_mint">#2DD4A7</color>
+    <color name="cifralink_bg_dark">#0B1220</color>
+    <color name="cifralink_bg_light">#F4F6F9</color>
+    <color name="cifralink_surface_dark">#111827</color>
+    <color name="cifralink_text_dark">#0B1220</color>
+    <color name="cifralink_text_muted">#475569</color>
+</resources>
